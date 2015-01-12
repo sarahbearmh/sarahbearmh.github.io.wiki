@@ -3,6 +3,7 @@
 * Email
 * Phone
 * etc
+
 ## Bio
 
 Short Description about myself and my major and why this major
