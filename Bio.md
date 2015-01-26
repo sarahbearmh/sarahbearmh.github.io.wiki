@@ -1,12 +1,12 @@
 # Sarah Headley
 ## Contact
-* Email
+* sarah.headley@eagles.ewu.edu
 * Phone
 * etc
 
 ## Bio
 
-Short Description about myself and my major and why this major
+Currently a senior in college I am at the very end of completing my courses for a degree in Computer Science as well as minors in Web Application Development and Computer Information Systems
 
 ## Education
 
