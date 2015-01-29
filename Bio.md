@@ -1,19 +1,38 @@
 # Sarah Headley
 ## Contact
 * sarah.headley@eagles.ewu.edu
-* Phone
-* etc
 
 ## Bio
 
-Currently a senior in college I am at the very end of completing my courses for a degree in Computer Science as well as minors in Web Application Development and Computer Information Systems
+Currently a senior in college I am at the very end of completing my courses for a degree in Computer Science as well as minors in Web Application Development and Computer Information Systems. In my spare time I like to ride my motorcycle or dance.
 
 ## Education
 
-1. High School
-2. College
+1. Mt. Spokane High School 2007-2011
+2. Eastern Washington University 2011-2015
 
 ## Experience
 
-* Experience A
-* Experience B
+* PAML 
+  * [Cinch](https://www.gocinch.com)
+    * Create a new, fully developed refund system for purchases
+    * Mass editing capabilities for test data
+    * QA Testing and Bug Fixing
+    * Brief Experience with automated testing
+* Essia Health
+  * EPIC tutor at Holy Family Hospital
+    * Help Doctors understand the EPIC EMR system
+* Spokane Indians Baseball 
+  * Cashier
+    * Interact with customers both one to one and one to many to deliver an outstanding experience at our stadium
+    * Prepare, deliver, and order food in a timely manner
+* Eastern Washington University
+  * Teacher's Assistant
+    * Grade students homework for CSCD340 - Operating Systems with Stu Steiner
+* Elderly Caretaker
+  * Help a woman with Alzheimer's complete everyday tasks and remain active
+* Penni's School of Dance
+  * Music Editor
+    * Cut and mix songs to specifications
+  * Program Creator
+    * Design an aesthetically pleasing program for the Dance Recital
