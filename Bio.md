@@ -11,6 +11,27 @@ Currently a senior in college I am at the very end of completing my courses for 
 1. Mt. Spokane High School 2007-2011
 2. Eastern Washington University 2011-2015
 
+### Skills
+
+* Operating Systems
+  * Windows
+  * Mac OS
+  * Linux
+* Languages
+  * C#
+  * C
+  * Java
+  * Python
+  * HTML
+  * CSS
+  * PHP
+  * Javascript
+* Design Programs
+  * Adobe
+    * Photoshop
+    * Illustrator
+    * InDesign
+
 ## Experience
 
 * PAML 
@@ -36,3 +57,19 @@ Currently a senior in college I am at the very end of completing my courses for 
     * Cut and mix songs to specifications
   * Program Creator
     * Design an aesthetically pleasing program for the Dance Recital
+* Spokane County Fairgrounds
+  * Floral Clerk
+    * Catalog entries
+    * Organize displays
+    * Direct patrons
+
+### Volunteer Work
+* Craig T. Nelson Golf Tournament
+* Bloomsday
+* Hoopfest
+* Lilac Services for the Blind
+
+### Extra Curricular Activities
+* National Society of Collegiate Scholars
+  * Treasurer 2013 - 2015
+* Dance Student
